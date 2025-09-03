@@ -25,7 +25,9 @@ SECRET_KEY = 'django-insecure-j!lrv5p&1ajy%xc@#^9ghv_!3m@=(f6##d-ut1k*dnwwiyx0-c
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["127.0.0.1","localhost","ilies.pythonanywhere.com"]
+STATIC_URL="static/"
+STATIC_ROOT= BASE_DIR / "static"
 
 
 # Application definition
